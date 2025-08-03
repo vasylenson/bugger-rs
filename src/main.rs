@@ -36,4 +36,16 @@ fn main() {
     });
 
     dbg!(account.balance());
+    print_account(&account);
+}
+
+fn print_account(account: &Account) {
+    let header = account
+        .all_categories()
+        .iter()
+        .map(|&c| c.name)
+        .collect::<Vec<&str>>()
+        .join(" | ");
+
+    println!("{}\n{}", header, "-".repeat(header.len()));
 }
