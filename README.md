@@ -1,0 +1,1 @@
+# Bugger: a budget manager
